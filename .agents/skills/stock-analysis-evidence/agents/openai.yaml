@@ -1,0 +1,4 @@
+interface:
+  display_name: "四维证据分析"
+  short_description: "固定四维证据质量、事件去重、评分贡献与来源引用检查流程"
+  default_prompt: "Use $stock-analysis-evidence to audit a four-dimension stock evidence analysis."
